@@ -1,0 +1,146 @@
+{
+	"info": {
+		"_postman_id": "a38d0016-c39b-4a35-b5d9-4094c4566ae9",
+		"name": "Inventario Microservicio - Semillas",
+		"description": "Colección de requests para probar el microservicio de semillas. Utiliza la variable de entorno base_url para apuntar a la URL del servidor.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48948350",
+		"_collection_link": "https://rojecacres01-5080104.postman.co/workspace/Ronal-jesus-Calvo-crespo's-Work~6d7a729c-955e-4389-80c8-9c94ea355dad/collection/48948350-a38d0016-c39b-4a35-b5d9-4094c4566ae9?action=share&source=collection_link&creator=48948350"
+	},
+	"item": [
+		{
+			"name": "Crear semilla",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"codigo\": \"S999\",\n  \"nombre\": \"Ejemplo\",\n  \"precio\": 1000.0,\n  \"stock\": 10,\n  \"tipoSemilla\": \"Cereal\",\n  \"porcentajeGerminacion\": 90.0,\n  \"fechaIngreso\": \"2025-10-01T10:00:00\",\n  \"proveedorNit\": \"900000000\"\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/api/v1/semillas",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"semillas"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Obtener semilla",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/semillas/S001",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"semillas",
+						"S001"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Actualizar semilla",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n  \"codigo\": \"S001\",\n  \"nombre\": \"Maíz mejorado\",\n  \"precio\": 1250.0,\n  \"stock\": 60,\n  \"tipoSemilla\": \"Cereal\",\n  \"porcentajeGerminacion\": 93.0,\n  \"fechaIngreso\": \"2025-10-01T11:00:00\",\n  \"proveedorNit\": \"900123456\"\n}"
+				},
+				"url": {
+					"raw": "{{base_url}}/api/v1/semillas/S001",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"semillas",
+						"S001"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Eliminar semilla",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/semillas/S999",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"semillas",
+						"S999"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Listar semillas con filtros",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/api/v1/semillas?tipo=Cereal&germinacionMin=85&desde=2025-09-01T00:00:00&hasta=2025-12-31T23:59:59",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"api",
+						"v1",
+						"semillas"
+					],
+					"query": [
+						{
+							"key": "tipo",
+							"value": "Cereal"
+						},
+						{
+							"key": "germinacionMin",
+							"value": "85"
+						},
+						{
+							"key": "desde",
+							"value": "2025-09-01T00:00:00"
+						},
+						{
+							"key": "hasta",
+							"value": "2025-12-31T23:59:59"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

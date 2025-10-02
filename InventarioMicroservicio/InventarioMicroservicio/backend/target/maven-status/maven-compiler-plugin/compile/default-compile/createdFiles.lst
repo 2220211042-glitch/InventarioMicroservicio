@@ -1,0 +1,16 @@
+com\unibague\inventario\domain\service\DeleteSemillaService.class
+com\unibague\inventario\domain\service\GetSemillaService.class
+com\unibague\inventario\adapter\rest\RestExceptionHandler.class
+com\unibague\inventario\InventarioApplication.class
+com\unibague\inventario\adapter\inmemory\InMemorySemillaRepository.class
+com\unibague\inventario\domain\model\Semilla.class
+com\unibague\inventario\domain\service\UpdateSemillaService.class
+com\unibague\inventario\domain\exception\SemillaAlreadyExistsException.class
+com\unibague\inventario\domain\exception\SemillaNotFoundException.class
+com\unibague\inventario\domain\service\CreateSemillaService.class
+com\unibague\inventario\adapter\rest\dto\SemillaRequest.class
+com\unibague\inventario\domain\service\ListSemillasService.class
+com\unibague\inventario\adapter\rest\SemillaController.class
+com\unibague\inventario\domain\port\SemillaRepository.class
+com\unibague\inventario\adapter\rest\mapper\SemillaMapper.class
+com\unibague\inventario\adapter\rest\dto\SemillaResponse.class
